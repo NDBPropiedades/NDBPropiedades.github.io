@@ -21,11 +21,11 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/martinez.html</loc>
+    <loc>https://ndbpropiedades.com.ar/barrios/olivos.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/olivos.html</loc>
+    <loc>https://ndbpropiedades.com.ar/barrios/martinez.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -105,6 +105,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ndbpropiedades.com.ar/barrios/vicente-lopez.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ndbpropiedades.com.ar/barrios/villa-martelli.html</loc>
     <priority>0.7</priority>
   </url>
@@ -154,6 +158,10 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/barrios/el-olivar.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/barrios/el-solar-de-san-isid.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -217,6 +225,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ndbpropiedades.com.ar/barrios/mayling-club-de-campo.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ndbpropiedades.com.ar/barrios/microcentro.html</loc>
     <priority>0.7</priority>
   </url>
@@ -245,7 +257,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/s-isi-vias-libert.html</loc>
+    <loc>https://ndbpropiedades.com.ar/barrios/s-isi-lasalle-rio.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -254,10 +266,6 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/barrios/san-sebastian.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/vicente-lopez.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -373,10 +381,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/7446579-venta-cochera-cubierta-en-la-calabria-san-isidro.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ndbpropiedades.com.ar/fichas/7470392-venta-casa-a-estrenar-4-dormitorios-jardin-pileta-con-vista-a-la-laguna-en-santa.html</loc>
     <priority>0.7</priority>
   </url>
@@ -438,10 +442,6 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/fichas/7778037-venta-cabana-de-3-ambientes-con-muelle-privado-delta-tigre.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/7779855-departamento-de-2-ambientes-con-patio-en-san-fernando.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -621,10 +621,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/9476978-casa-de-4-ambientes-con-galeria-y-jardin-en-san-isidro.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ndbpropiedades.com.ar/fichas/9477005-terreno-en-venta-de-15-000-m2-en-la-lonja-pilar.html</loc>
     <priority>0.7</priority>
   </url>
@@ -654,10 +650,6 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/fichas/10337106-departamento-en-venta-de-3-ambientes-con-balcon-en-monserrat.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/10343884-casa-en-venta-de-4-ambientes-con-patio-en-martinez.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -698,10 +690,6 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/fichas/12366586-local-comercial-en-alquiler-en-san-fernando.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/12424409-departamento-en-alquiler-de-2-ambientes-con-balcon-y-cochera-en-san-isidro.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -798,6 +786,18 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/fichas/14513830-casa-en-venta-de-6-ambientes-con-jardin-y-pileta-en-el-barrio-santa-ana-villanue.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/fichas/14538298-departamento-en-alquiler-de-2-ambientes-en-complejo-al-rio-vicente-lopez.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/fichas/14538436-casa-en-alquiler-de-5-ambientes-en-mayling-club-de-campo.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/fichas/14539866-departamento-en-venta-de-3-ambientes-en-el-solar-de-san-isidro.html</loc>
     <priority>0.7</priority>
   </url>
 </urlset>
