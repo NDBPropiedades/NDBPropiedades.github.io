@@ -21,11 +21,11 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/olivos.html</loc>
+    <loc>https://ndbpropiedades.com.ar/barrios/martinez.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/martinez.html</loc>
+    <loc>https://ndbpropiedades.com.ar/barrios/olivos.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -182,6 +182,10 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/barrios/habitat-residencias.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/barrios/jardines-de-san-isidro.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -378,6 +382,10 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/fichas/7446003-lote-en-venta-el-barrio-el-olivar-pilar.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/fichas/7446579-venta-cochera-cubierta-en-la-calabria-san-isidro.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -653,6 +661,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ndbpropiedades.com.ar/fichas/10343884-casa-en-venta-de-4-ambientes-con-patio-en-martinez.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ndbpropiedades.com.ar/fichas/10488413-ph-ende-3-ambientes-con-patio-en-san-isidro.html</loc>
     <priority>0.7</priority>
   </url>
@@ -797,7 +809,11 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/14539866-departamento-en-venta-de-3-ambientes-en-el-solar-de-san-isidro.html</loc>
+    <loc>https://ndbpropiedades.com.ar/fichas/14539866-venta-departamento-3-ambientes-en-duplex-en-el-solar-de-san-isidro.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/fichas/14548682-departamento-en-alquiler-de-3-ambientes-con-jardin-en-jardines-de-san-isidro.html</loc>
     <priority>0.7</priority>
   </url>
 </urlset>
