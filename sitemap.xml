@@ -261,6 +261,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ndbpropiedades.com.ar/barrios/s-isidro-alto.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ndbpropiedades.com.ar/barrios/san-cristobal.html</loc>
     <priority>0.7</priority>
   </url>
@@ -485,7 +489,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/7993384-monoambiente-en-venta-en-san-isidro.html</loc>
+    <loc>https://ndbpropiedades.com.ar/fichas/7993384-monoambiente-en-venta-en-el-centro-de-san-isidro.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -814,6 +818,10 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/fichas/14548682-departamento-en-alquiler-de-3-ambientes-con-jardin-en-jardines-de-san-isidro.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/fichas/14572551-casa-en-venta-de-3-dormitorios-y-jardin-en-san-isidro.html</loc>
     <priority>0.7</priority>
   </url>
 </urlset>
