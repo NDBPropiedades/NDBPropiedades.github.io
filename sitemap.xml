@@ -57,6 +57,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ndbpropiedades.com.ar/barrios/vicente-lopez.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ndbpropiedades.com.ar/barrios/countries-b-cerrado-pilar.html</loc>
     <priority>0.7</priority>
   </url>
@@ -94,10 +98,6 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/barrios/tigre.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/vicente-lopez.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -242,6 +242,10 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/barrios/nordelta.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/barrios/palermo-soho.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -822,6 +826,14 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/fichas/14572551-casa-en-venta-de-3-dormitorios-y-jardin-en-san-isidro.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/fichas/14958551-monoambiente-con-balcon-y-amenities-en-palermo-soho.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/fichas/14960155-departamento-en-venta-en-duplex-de-3-ambientes-con-terraza-a-estrenar-en-vicente.html</loc>
     <priority>0.7</priority>
   </url>
 </urlset>
