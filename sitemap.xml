@@ -29,11 +29,11 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/san-fernando.html</loc>
+    <loc>https://ndbpropiedades.com.ar/barrios/palermo.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/palermo.html</loc>
+    <loc>https://ndbpropiedades.com.ar/barrios/san-fernando.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -46,10 +46,6 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/barrios/beccar-vias-rolon.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/belgrano.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -66,6 +62,10 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/barrios/beccar.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/barrios/belgrano.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -593,10 +593,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/8452767-semipiso-en-venta-de-4-ambientes-en-belgrano.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ndbpropiedades.com.ar/fichas/8456026-departamento-en-venta-de-2-ambientes-con-balcon-y-cochera-en-victoria.html</loc>
     <priority>0.7</priority>
   </url>
@@ -834,6 +830,10 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/fichas/14960155-departamento-en-venta-en-duplex-de-3-ambientes-con-terraza-a-estrenar-en-vicente.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/fichas/14972175-departamento-en-venta-de-4-ambientes-con-balcon-y-cochera-en-palermo.html</loc>
     <priority>0.7</priority>
   </url>
 </urlset>
