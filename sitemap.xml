@@ -21,11 +21,11 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/olivos.html</loc>
+    <loc>https://ndbpropiedades.com.ar/barrios/martinez.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/martinez.html</loc>
+    <loc>https://ndbpropiedades.com.ar/barrios/olivos.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -38,6 +38,10 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/barrios/punta-chica.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/barrios/beccar.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -62,10 +66,6 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/barrios/countries-b-cerrado-pilar.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/beccar.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -842,6 +842,14 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/fichas/14990373-departamento-en-alquiler-de-2-ambientes-con-patio-interno-en-palermo.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/fichas/15000295-departamento-en-venta-de-3-dormitorios-con-balcon-y-cochera-en-martinez.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/fichas/15004199-departamento-en-venta-de-3-ambientes-con-balcon-en-beccar.html</loc>
     <priority>0.7</priority>
   </url>
 </urlset>
