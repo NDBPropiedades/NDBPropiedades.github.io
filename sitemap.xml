@@ -69,10 +69,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/belgrano.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ndbpropiedades.com.ar/barrios/la-lucila-vias-libert.html</loc>
     <priority>0.7</priority>
   </url>
@@ -90,10 +86,6 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/barrios/s-fer-vias-centro.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/santa-ana.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -126,6 +118,10 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/barrios/beccar-alto.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/barrios/belgrano.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -269,11 +265,11 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/san-cristobal.html</loc>
+    <loc>https://ndbpropiedades.com.ar/barrios/san-sebastian.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/san-sebastian.html</loc>
+    <loc>https://ndbpropiedades.com.ar/barrios/santa-ana.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -398,10 +394,6 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/fichas/7446579-venta-cochera-cubierta-en-la-calabria-san-isidro.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/7470392-venta-casa-a-estrenar-4-dormitorios-jardin-pileta-con-vista-a-la-laguna-en-santa.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -569,10 +561,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/8427146-monoambiente-con-balcon-y-cochera-en-edificio-con-amenities-en-san-cristobal.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ndbpropiedades.com.ar/fichas/8427397-venta-en-bloque-5-locales-casa-en-don-torcuato.html</loc>
     <priority>0.7</priority>
   </url>
@@ -654,10 +642,6 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/fichas/9867563-departamento-en-venta-de-3-ambientes-en-duplex-en-la-calabria-san-isidro.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/9876238-departamento-de-2-ambientes-en-alquiler-con-balcon-y-cochera-en-belgrano.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -753,7 +737,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/13558072-chalet-en-venta-de-4-ambientes-con-jardin-y-parrilla-en-martinez.html</loc>
+    <loc>https://ndbpropiedades.com.ar/fichas/13558072-casa-en-venta-de-4-ambientes-con-jardin-y-parrilla-en-martinez.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
