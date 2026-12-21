@@ -53,19 +53,15 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/la-lucila.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/pilar.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ndbpropiedades.com.ar/barrios/vicente-lopez.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/barrios/countries-b-cerrado-pilar.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/barrios/la-lucila.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -82,6 +78,10 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/barrios/nunez.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/barrios/pilar.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -505,10 +505,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/8067286-casa-5-dormitorios-con-jardin-y-pileta-en-la-lucila-vias-a-libertador.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ndbpropiedades.com.ar/fichas/8074626-monoambiente-en-venta-con-cochera-en-el-barrio-altos-del-ombu-pilar.html</loc>
     <priority>0.7</priority>
   </url>
@@ -810,10 +806,6 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/fichas/14988186-casa-en-venta-de-3-dormitorios-con-jardin-en-olivos.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/14988976-casa-en-alquiler-de-3-dormitorios-con-jardin-en-pilar.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
