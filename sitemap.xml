@@ -33,11 +33,11 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/san-fernando.html</loc>
+    <loc>https://ndbpropiedades.com.ar/barrios/punta-chica.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/barrios/punta-chica.html</loc>
+    <loc>https://ndbpropiedades.com.ar/barrios/san-fernando.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -818,6 +818,10 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/fichas/15004199-departamento-en-venta-de-3-ambientes-con-balcon-en-beccar.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/fichas/15035638-terreno-de-352-m2-en-venta-en-punta-chica-san-fernando.html</loc>
     <priority>0.7</priority>
   </url>
 </urlset>
