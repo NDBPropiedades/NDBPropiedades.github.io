@@ -121,6 +121,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ndbpropiedades.com.ar/barrios/beccar-plaza.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ndbpropiedades.com.ar/barrios/belgrano.html</loc>
     <priority>0.7</priority>
   </url>
@@ -130,6 +134,10 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/barrios/capilla-del-senor.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/barrios/casas-del-puerto-s-isidro.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -337,10 +345,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/7230510-departamento-3-ambientes-con-cochera-en-alquiler-en-punta-chica.html</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://ndbpropiedades.com.ar/fichas/7230656-departamento-en-venta-de-2-ambientes-en-el-centro-de-san-isidro.html</loc>
     <priority>0.7</priority>
   </url>
@@ -349,7 +353,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/7246347-terrenos-en-venta-de-300-m2-en-san-jeronimo-ii-matheu.html</loc>
+    <loc>https://ndbpropiedades.com.ar/fichas/7246347-terreno-en-venta-de-300-m2-en-san-jeronimo-ii-matheu.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -373,11 +377,11 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/7372923-venta-casa-2-dormitorios-a-estrenar-jardin-en-san-jeronimo-i-matheu-escobar.html</loc>
+    <loc>https://ndbpropiedades.com.ar/fichas/7372923-venta-casa-2-dormitorios-a-estrenar-con-jardin-en-san-jeronimo-i-matheu-escobar.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/7372927-terrenos-desde-375-m2-en-san-juan-bautista-villa-rosa-pilar.html</loc>
+    <loc>https://ndbpropiedades.com.ar/fichas/7372927-terreno-en-venta-de-392-m2-en-san-juan-bautista-villa-rosa-pilar.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -457,15 +461,15 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/7861585-casa-en-venta-de-3-dormitorios-en-el-alto-de-martinez.html</loc>
+    <loc>https://ndbpropiedades.com.ar/fichas/7861585-casa-en-venta-de-3-dormitorios-y-patio-en-martinez.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/7873019-departamento-en-venta-de-dos-ambientes-en-floresta.html</loc>
+    <loc>https://ndbpropiedades.com.ar/fichas/7873019-venta-departamento-2-ambientes-en-floresta.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/7915666-departamento-en-venta-de-5-ambientes-en-el-barrio-el-talar-de-martinez.html</loc>
+    <loc>https://ndbpropiedades.com.ar/fichas/7915666-departamento-en-venta-de-5-ambientes-en-el-talar-de-martinez.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -493,7 +497,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/8055860-casa-en-venta-de-4-ambientes-con-jardin-en-punta-chica.html</loc>
+    <loc>https://ndbpropiedades.com.ar/fichas/8055860-casa-en-venta-a-estrenar-de-4-ambientes-con-jardin-en-punta-chica.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -505,7 +509,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/8076539-casa-en-venta-de-5-ambientes-con-jardin-en-el-naudir.html</loc>
+    <loc>https://ndbpropiedades.com.ar/fichas/8076539-casa-en-venta-de-4-dormitorios-jardin-en-el-naudir.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -577,7 +581,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/8492695-casa-en-venta-de-5-ambientes-con-3-dormitorios-jardin-pileta-y-cochera-en-martin.html</loc>
+    <loc>https://ndbpropiedades.com.ar/fichas/8492695-casa-en-venta-4-dormitorios-jardin-y-pileta-en-martinez.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -586,6 +590,10 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/fichas/8558629-departamento-en-venta-de-3-ambientes-en-pozo-con-terraza-privada-en-san-isidro.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/fichas/8559666-departamento-en-alquiler-de-2-ambientes-en-beccar-plaza.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -697,7 +705,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/12440554-casa-en-venta-de-4-dormitorios-con-jardin-y-pileta-pilaren-habitat-residencias.html</loc>
+    <loc>https://ndbpropiedades.com.ar/fichas/12440554-casa-en-venta-de-4-dormitorios-con-jardin-y-pileta-en-habitat-residencias-pilar.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -705,7 +713,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/13166477-muy-buen-terreno-de-403-m2-en-el-barrio-san-benicio-pilar.html</loc>
+    <loc>https://ndbpropiedades.com.ar/fichas/13166477-terreno-en-venta-de-403-m2-en-san-benicio-pilar.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -721,7 +729,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/13352330-monoambiente-con-balcon-en-belgrano.html</loc>
+    <loc>https://ndbpropiedades.com.ar/fichas/13352330-venta-monoambiente-con-balcon-en-belgrano.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -801,7 +809,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ndbpropiedades.com.ar/fichas/14990373-departamento-en-alquiler-de-2-ambientes-con-patio-interno-en-palermo.html</loc>
+    <loc>https://ndbpropiedades.com.ar/fichas/14990373-ph-en-alquiler-de-2-ambientes-con-patio-interno-en-palermo.html</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -818,6 +826,10 @@
   </url>
   <url>
     <loc>https://ndbpropiedades.com.ar/fichas/15058453-departamento-en-alquiler-de-3-ambientes-en-olivos.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ndbpropiedades.com.ar/fichas/15062260-departamento-en-alquiler-de-3-dormitorios-en-casas-del-puerto-s-isidro.html</loc>
     <priority>0.7</priority>
   </url>
 </urlset>
